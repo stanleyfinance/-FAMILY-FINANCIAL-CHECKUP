@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="香港家庭保障及強積金退休缺口互動測算工具｜一般教育用途估算。">
+  <title>香港家庭保障及強積金退休缺口測算工具｜Stanley</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f172a'/%3E%3Cpath d='M20 68 42 30h12l26 38H65L49 43 35 68z' fill='%23d4af37'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="vendor/chart.umd.min.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-mark" href="#top" aria-label="返回頁首">SF<span>5888</span></a>
+      <div class="header-identity">
+        <strong></strong>
+        <span>AMG Wealth Management Limited｜ 方先生 Stanley</span>
+        <span>持牌保險經紀及註冊強積金中介人</span>
+      </div>
+      <a class="header-cta" href="#consult">預約檢視 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> HONG KONG · FAMILY FINANCIAL CHECKUP</div>
+        <h1>為家庭責任做好準備，<br><em>為退休生活提早規劃。</em></h1>
+        <p class="hero-copy">用幾分鐘整理保障與退休數字，看看現況與目標之間還有多少距離。</p>
+        <div class="hero-note"><span class="note-icon">i</span> 即時估算・毋須提交個人資料・本頁不會儲存你的輸入</div>
+        <div class="hero-bottom"><span>家庭保障 × 強積金退休</span><span>01 — 02　互動測算</span></div>
+      </div>
+    </section>
+
+    <nav class="module-tabs" aria-label="測算模組" role="tablist">
+      <button class="module-tab is-active" id="tab-protection" role="tab" aria-selected="true" aria-controls="protection" data-tab="protection"><span class="tab-number">01</span><span>家庭保障缺口</span></button>
+      <button class="module-tab" id="tab-retirement" role="tab" aria-selected="false" aria-controls="retirement" data-tab="retirement"><span class="tab-number">02</span><span>MPF 退休儲備</span></button>
+    </nav>
+
+    <section class="module-section is-active" id="protection" role="tabpanel" aria-labelledby="tab-protection">
+      <div class="section-heading">
+        <div><p class="section-kicker">FAMILY PROTECTION</p><h2>家庭保障缺口測算</h2></div>
+        <span class="section-index">01 / 02</span>
+      </div>
+      <p class="section-intro">以家庭必要開支、供養年期及貸款餘額，估算家庭責任保障與危疾緩衝需要。</p>
+      <div class="calculator-grid">
+        <div class="input-card">
+          <div class="card-heading"><span class="heading-icon">01</span><div><h3>你的家庭資料</h3><p>拖動滑桿或直接輸入數字</p></div></div>
+          <div class="field-list">
+            <div class="field" data-field="age">
+              <div class="field-top"><label for="p-age-range">現時年齡</label><div class="value-wrap"><input id="p-age-number" class="number-input" type="number" min="20" max="60" step="1" value="35" aria-label="現時年齡，歲"><span>歲</span></div></div>
+              <input id="p-age-range" class="range-input" type="range" min="20" max="60" step="1" value="35" aria-label="調整現時年齡">
+              <div class="range-ends"><span>20 歲</span><span>60 歲</span></div>
+            </div>
+            <div class="field" data-field="monthlyHousehold">
+              <div class="field-top"><label for="p-monthly-range">每月家庭必要開支</label><div class="value-wrap"><span>HK$</span><input id="p-monthly-number" class="number-input" type="number" min="5000" max="150000" step="1000" value="25000" aria-label="每月家庭必要開支，港元"></div></div>
+              <input id="p-monthly-range" class="range-input" type="range" min="5000" max="150000" step="1000" value="25000" aria-label="調整每月家庭必要開支">
+              <div class="range-ends"><span>HK$5,000</span><span>HK$150,000</span></div>
+            </div>
+            <div class="field" data-field="supportYears">
+              <div class="field-top"><label for="p-years-range">需供養家庭年期</label><div class="value-wrap"><input id="p-years-number" class="number-input" type="number" min="1" max="40" step="1" value="15" aria-label="需供養家庭年期，年"><span>年</span></div></div>
+              <input id="p-years-range" class="range-input" type="range" min="1" max="40" step="1" value="15" aria-label="調整需供養家庭年期">
+              <div class="range-ends"><span>1 年</span><span>40 年</span></div>
+            </div>
+            <div class="field" data-field="loans">
+              <div class="field-top"><label for="p-loans-range">按揭及私人貸款餘額</label><div class="value-wrap"><span>HK$</span><input id="p-loans-number" class="number-input" type="number" min="0" max="30000000" step="100000" value="3000000" aria-label="按揭及私人貸款餘額，港元"></div></div>
+              <input id="p-loans-range" class="range-input" type="range" min="0" max="30000000" step="100000" value="3000000" aria-label="調整按揭及私人貸款餘額">
+              <div class="range-ends"><span>HK$0</span><span>HK$30,000,000</span></div>
+            </div>
+            <div class="field" data-field="lifeCover">
+              <div class="field-top"><label for="p-life-range">現有人壽保額</label><div class="value-wrap"><span>HK$</span><input id="p-life-number" class="number-input" type="number" min="0" max="30000000" step="100000" value="500000" aria-label="現有人壽保額，港元"></div></div>
+              <input id="p-life-range" class="range-input" type="range" min="0" max="30000000" step="100000" value="500000" aria-label="調整現有人壽保額">
+              <div class="range-ends"><span>HK$0</span><span>HK$30,000,000</span></div>
+            </div>
+            <div class="field" data-field="ciCover">
+              <div class="field-top"><label for="p-ci-range">現有危疾保額</label><div class="value-wrap"><span>HK$</span><input id="p-ci-number" class="number-input" type="number" min="0" max="15000000" step="100000" value="300000" aria-label="現有危疾保額，港元"></div></div>
+              <input id="p-ci-range" class="range-input" type="range" min="0" max="15000000" step="100000" value="300000" aria-label="調整現有危疾保額">
+              <div class="range-ends"><span>HK$0</span><span>HK$15,000,000</span></div>
+            </div>
+          </div>
+          <div class="assumption-note"><span>計算方式</span> 家庭責任＝必要開支 × 12 × 供養年期＋貸款；危疾緩衝＝必要開支 × 36 個月。</div>
+        </div>
+        <div class="results-column">
+          <div class="result-card result-primary"><div class="result-label">建議總身故／家庭責任保障額</div><div class="result-amount" id="life-target">HK$0</div><div class="result-caption">供養責任與現有貸款的合計估算</div></div>
+          <div class="gap-card gap-red" id="life-gap-card"><div class="gap-head"><span class="gap-dot"></span>人壽保障缺口</div><div class="gap-amount" id="life-gap">HK$0</div><div class="gap-foot" id="life-gap-caption"></div></div>
+          <div class="result-card"><div class="result-label">建議危疾康復緩衝額 <span class="soft-tag">36 個月</span></div><div class="result-amount" id="ci-target">HK$0</div><div class="result-caption">相當於 3 年家庭支出及收入替代緩衝</div></div>
+          <div class="gap-card gap-orange" id="ci-gap-card"><div class="gap-head"><span class="gap-dot"></span>危疾保障缺口</div><div class="gap-amount" id="ci-gap">HK$0</div><div class="gap-foot" id="ci-gap-caption"></div></div>
+        </div>
+      </div>
+      <div class="chart-card"><div class="chart-heading"><div><p class="section-kicker">COVERAGE SNAPSHOT</p><h3>現有保障 vs 建議保障額</h3></div><span class="chart-legend"><i class="legend-current"></i>現有　<i class="legend-target"></i>建議</span></div><div class="chart-wrap chart-protection"><canvas id="protectionChart" aria-label="人壽與危疾的現有保障和建議保障額對比圖" role="img"></canvas></div></div>
+    </section>
+
+    <section class="module-section" id="retirement" role="tabpanel" aria-labelledby="tab-retirement" hidden>
+      <div class="section-heading">
+        <div><p class="section-kicker">RETIREMENT READINESS</p><h2>MPF 退休儲備缺口</h2></div>
+        <span class="section-index">02 / 02</span>
+      </div>
+      <p class="section-intro">以目前儲備與每月供款推算退休資產，並估算退休生活費所需資金。</p>
+      <div class="calculator-grid">
+        <div class="input-card">
+          <div class="card-heading"><span class="heading-icon">02</span><div><h3>退休規劃假設</h3><p>可按自己的計劃調整</p></div></div>
+          <div class="field-list">
+            <div class="field"><div class="field-top"><label for="r-age-range">現時年齡</label><div class="value-wrap"><input id="r-age-number" class="number-input" type="number" min="20" max="60" step="1" value="35" aria-label="退休測算用現時年齡，歲"><span>歲</span></div></div><input id="r-age-range" class="range-input" type="range" min="20" max="60" step="1" value="35" aria-label="調整現時年齡"><div class="range-ends"><span>20 歲</span><span>60 歲</span></div></div>
+            <div class="field"><div class="field-top"><label for="r-retire-range">目標退休年齡</label><div class="value-wrap"><input id="r-retire-number" class="number-input" type="number" min="45" max="80" step="1" value="65" aria-label="目標退休年齡，歲"><span>歲</span></div></div><input id="r-retire-range" class="range-input" type="range" min="45" max="80" step="1" value="65" aria-label="調整目標退休年齡"><div class="range-ends"><span>45 歲</span><span>80 歲</span></div></div>
+            <div class="field"><div class="field-top"><label for="r-expense-range">退休後每月理想生活費 <span class="sub-label">今日購買力</span></label><div class="value-wrap"><span>HK$</span><input id="r-expense-number" class="number-input" type="number" min="5000" max="200000" step="1000" value="20000" aria-label="退休後每月生活費，以今日購買力計，港元"></div></div><input id="r-expense-range" class="range-input" type="range" min="5000" max="200000" step="1000" value="20000" aria-label="調整退休後每月理想生活費"><div class="range-ends"><span>HK$5,000</span><span>HK$200,000</span></div></div>
+            <div class="field"><div class="field-top"><label for="r-years-range">預計退休年期</label><div class="value-wrap"><input id="r-years-number" class="number-input" type="number" min="5" max="45" step="1" value="20" aria-label="預計退休年期，年"><span>年</span></div></div><input id="r-years-range" class="range-input" type="range" min="5" max="45" step="1" value="20" aria-label="調整預計退休年期"><div class="range-ends"><span>5 年</span><span>45 年</span></div></div>
+            <div class="field"><div class="field-top"><label for="r-balance-range">現有 MPF 及退休儲備</label><div class="value-wrap"><span>HK$</span><input id="r-balance-number" class="number-input" type="number" min="0" max="30000000" step="50000" value="300000" aria-label="現有強積金及退休儲備，港元"></div></div><input id="r-balance-range" class="range-input" type="range" min="0" max="30000000" step="50000" value="300000" aria-label="調整現有強積金及退休儲備"><div class="range-ends"><span>HK$0</span><span>HK$30,000,000</span></div></div>
+            <div class="field"><div class="field-top"><label for="r-contribution-range">每月總供款</label><div class="value-wrap"><span>HK$</span><input id="r-contribution-number" class="number-input" type="number" min="0" max="100000" step="100" value="3000" aria-label="每月僱主、僱員及自願性供款合計，港元"></div></div><input id="r-contribution-range" class="range-input" type="range" min="0" max="100000" step="100" value="3000" aria-label="調整每月總供款"><div class="range-ends"><span>HK$0</span><span>HK$100,000</span></div></div>
+            <div class="field"><div class="field-top"><label for="r-return-range">預期年均回報率</label><div class="value-wrap"><input id="r-return-number" class="number-input" type="number" min="2" max="8" step="0.1" value="4.5" aria-label="預期年均回報率，百分比"><span>%</span></div></div><input id="r-return-range" class="range-input" type="range" min="2" max="8" step="0.1" value="4.5" aria-label="調整預期年均回報率"><div class="range-ends"><span>2%</span><span>8%</span></div></div>
+            <div class="field"><div class="field-top"><label for="r-inflation-range">預期通脹率</label><div class="value-wrap"><input id="r-inflation-number" class="number-input" type="number" min="0" max="8" step="0.1" value="2.5" aria-label="預期通脹率，百分比"><span>%</span></div></div><input id="r-inflation-range" class="range-input" type="range" min="0" max="8" step="0.1" value="2.5" aria-label="調整預期通脹率"><div class="range-ends"><span>0%</span><span>8%</span></div></div>
+          </div>
+          <div class="assumption-note"><span>計算假設</span> 月末供款及月複利；退休支出按通脹逐月增長，並按同一預期回報率折現至退休時點。未計費用、稅務或投資波動。</div>
+        </div>
+        <div class="results-column">
+          <div class="result-card"><div class="result-label">距離目標退休年齡</div><div class="result-amount"><span id="years-to-retire">30</span><small>年</small></div><div class="result-caption" id="retire-age-caption">預計於 65 歲退休</div></div>
+          <div class="result-card result-primary"><div class="result-label">預計退休時 MPF 及儲備總額</div><div class="result-amount" id="projected-assets">HK$0</div><div class="result-caption" id="assets-breakdown"></div></div>
+          <div class="result-card"><div class="result-label">退休時所需儲備目標</div><div class="result-amount" id="retirement-target">HK$0</div><div class="result-caption" id="target-breakdown"></div></div>
+          <div class="gap-card gap-red" id="retirement-gap-card"><div class="gap-head"><span class="gap-dot"></span>退休儲備缺口</div><div class="gap-amount" id="retirement-gap">HK$0</div><div class="gap-foot" id="retirement-gap-caption"></div></div>
+          <div class="result-card result-monthly"><div class="result-label">填補缺口所需額外月儲蓄</div><div class="result-amount" id="extra-saving">HK$0<small>/月</small></div><div class="result-caption" id="extra-saving-caption">由現在起每月底額外儲蓄的估算</div></div>
+        </div>
+      </div>
+      <div class="chart-card"><div class="chart-heading"><div><p class="section-kicker">PROJECTED GROWTH</p><h3>資產累積曲線 vs 退休目標</h3></div><span class="chart-small-note">以目前輸入假設推算</span></div><div class="chart-wrap chart-growth"><canvas id="growthChart" aria-label="目前至目標退休年齡的資產累積曲線和退休儲備目標線" role="img"></canvas></div><div class="chart-footnote">目標線是退休時點的資金目標示意，並非保證收益或預測。</div></div>
+      <div class="chart-card donut-card"><div class="chart-heading"><div><p class="section-kicker">RETIREMENT FUND MIX</p><h3>預計退休資金來源佔比</h3></div></div><div class="donut-layout"><div class="chart-wrap chart-donut"><canvas id="sourceChart" aria-label="退休時現有儲備增值與供款累積的資金來源佔比圖" role="img"></canvas></div><div class="donut-legend" id="source-legend"></div></div></div>
+    </section>
+
+    <section class="diagnosis" id="diagnosis" aria-labelledby="diagnosis-title">
+      <div class="diagnosis-top"><div><p class="section-kicker">YOUR PERSONAL CHECKUP</p><h2 id="diagnosis-title">保障與退休健康度</h2></div><div class="health-badge" id="health-badge"><span class="health-dot"></span><span id="health-grade">尚待測算</span></div></div>
+      <p class="diagnosis-intro" id="health-summary" aria-live="polite">調整上方數字，這裡會即時更新你的保障與退休準備摘要。</p>
+      <div class="recommendation-list" id="recommendations" aria-live="polite"></div>
+      <div class="report-actions"><button class="button button-gold" id="copy-report" type="button"><span class="button-icon">▣</span>一鍵複製測算報告摘要</button><span class="copy-status" id="copy-status" role="status" aria-live="polite"></span><a class="button button-outline" href="#consult">查看預約方式 <span aria-hidden="true">↓</span></a></div>
+      <p class="report-hint">摘要只包含本頁計算結果。複製後可自行貼上並選擇是否透過 WhatsApp 分享。</p>
+    </section>
+
+    <section class="consult-card" id="consult" aria-labelledby="consult-title">
+      <div class="consult-copy"><p class="section-kicker">NEXT STEP · NO OBLIGATION</p><h2 id="consult-title">想一起看看你的規劃？</h2><p>預約免費 1 對 1 檢視，先了解現況，再按你的家庭需要討論下一步。</p><div class="consult-contact" id="consult-contact"><br>方先生 Stanley</div></div>
+      <button class="button button-gold consult-button" id="consult-button" type="button">立即向方先生（Stanley）預約免費 1 對 1 檢視 <span aria-hidden="true">↗</span></button>
+      <p class="consult-feedback" id="consult-feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"> <span></span></div>
+    <p class="footer-advisor">AMG Wealth Management Limited  方先生 Stanley<br>（持牌保險經紀及註冊強積金中介人）</p>
+    <div class="footer-rule"></div>
+    <p class="disclaimer"><strong>重要聲明</strong>：本測算工具提供的結果僅供一般參考及教育用途，根據用戶輸入及簡化假設計算，不構成任何受規管投資建議、保險建議、推介、要約或邀請。估算並非保證，沒有考慮個人完整財務狀況、產品費用、稅務、通脹及投資回報波動等全部因素。實際保障需要及退休結果會因個人情況、產品條款、供款及市場表現而異。作出任何財務決定前，應按個人需要尋求適當的專業意見，並參閱相關產品文件及適用披露。</p>
+    <div class="footer-bottom"><span>© 2026 史丹利的理財世界</span><span>香港家庭保障 × MPF 退休測算</span></div>
+  </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "hk-family-mpf-gap-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hong Kong family protection and MPF retirement gap calculator (Traditional Chinese)",
+  "scripts": {
+    "serve": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "build:offline": "python3 scripts/build-offline.py",
+    "test": "node tests/calculations.test.cjs"
+  }
+}
